@@ -1,0 +1,514 @@
+/* font-family: "Montserrat", sans-serif;
+ font-family: "Arvo", serif;
+   font-family: "Open Sans", sans-serif;
+
+ */
+
+
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.container {  display: grid;
+  grid-template-columns: 2fr 2fr;
+  grid-template-rows: auto;
+  gap: 0px 0px;
+  grid-auto-flow: row;
+  grid-template-areas:
+    "evporator evporator"
+    "evporator evporator"
+    "evporator evporator"
+    "touch-photos touch-photos"
+    "touch-photos touch-photos"
+    "touch-photos touch-photos"
+    "keyboard games"
+    "keyboard games"
+    "keyboard games"
+    "iphone-screen iphone-screen"
+    "iphone-screen iphone-screen"
+    "iphone-screen iphone-screen"
+    "twitter icloud"
+    "twitter icloud"
+    "twitter icloud"
+    "best-choice icloud"
+    "best-choice icloud"
+    "best-choice icloud"
+    "popular popular"
+    "display-vision display-vision"
+    "display-vision display-vision";
+}
+.keyboard {
+    grid-area: keyboard;
+    background-color: #F05638;
+    text-align: center;
+    padding-top: 25px;
+}
+
+.keyboard img {
+    width: 100%;
+}
+
+.keyboard h3 {
+    font-family: "Arvo", serif;
+    color: #FFFBFB;
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 32px;
+    padding-bottom: 20px;
+    
+}
+
+.keyboard a {
+    font-family: "Open Sans", sans-serif;
+    color: #FFC80A;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 26px;
+    letter-spacing: 2.4px;
+    text-decoration: none;
+    margin-top: 20px;
+}
+
+.arrow {
+    font-size: 18px;
+}
+
+.games {
+    grid-area: games;
+    background-color: #F7F8F9;
+    text-align: center;
+    padding: 30px 0;
+}
+
+.games img {
+    width: 75%;
+    padding-right: 40px;
+}
+
+.games h3 {
+    font-family: "Arvo", sans-serif;
+    color: #333333;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 32px;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+
+.games a {
+    font-family: "Open Sans", sans-serif;
+    color: #27B9C2;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 26px;
+    letter-spacing: 2.4px;
+    text-decoration: none;
+}
+
+.twitter {
+    grid-area: twitter;
+    background-color: #38D5F4;
+    overflow: hidden;
+    position: relative;
+}
+
+.twitter .twitter-cir {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    background-color: #35CFED;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.twitter-cir img {
+    width: 50%;
+}
+
+.twitter-cir h3 {
+    font-family: "Arvo", sans-serif;
+    color: #FFFFFF;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 32px;
+    padding-top: 10px;
+}
+
+.evporator {
+    grid-area: evporator;
+    background-color: #F7F8F9;
+    text-align: center;
+    padding: 65px;
+}
+
+.evporator h4 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 20px;
+    color: #9FA3A7;
+    letter-spacing: 2px;
+}
+
+.evporator h1 {
+    font-family: "Arvo", sans-serif;
+    font-weight: 400;
+    font-size: 48px;
+    line-height: 60px;
+    color: #333333;
+    margin: 20px 0 10px;
+}
+
+.evporator a {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 26px;
+    color: #27B9C2;
+}
+
+/* ========================================================= */
+.icloud {
+    grid-area: icloud;
+    background-color: #8F76BC;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.icloud-circle {
+    display: flex;
+    width: 373px;
+    height: 373px;
+    border-radius: 50%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #8166b0;
+
+}
+
+.icloud .circle-text {
+    height: 20px;
+    width: 100px;
+    border-radius: 60px;
+    padding: 5px;
+    text-align: center;
+    background-color: #8B72B6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-family: "Open Sans", sans-serif;
+    letter-spacing: 2.4px;
+    font-size: 10px;
+    line-height: 23px;
+    color: #FFFFFF;
+}
+
+
+.icloud .icloud-circle h6 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 20px;
+    color: #FFFFFF;
+    letter-spacing: 2px;
+}
+
+.icloud .circle-text img {
+    width: 50%;
+    padding-top: 10px;
+}
+
+.icloud-circle .floopy {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.icloud-circle .floopy img {
+    max-width: 60%;
+    display: block;
+    margin-top: 20px;
+}
+
+.icloud .icloud-text {
+    text-align: center;
+    padding: 10px 30px;
+}
+
+.icloud-text h3 {
+    font-family: "Arvo", sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 36px;
+    color: #FFFFFF;
+}
+
+.icloud-text p {
+    font-family: "Open Sans", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 26px;
+    color: #FFFFFF;
+}
+
+.button {
+    margin-top: 30px;
+    padding: 14px 28px;
+    border-radius: 50px;
+    background-color: #ffc80a;
+    color: #000;
+    font-family: "Open Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 26px;
+    letter-spacing: 2.4px;
+    text-transform: uppercase;
+    text-decoration: none;
+    cursor: pointer;
+    display: inline-block;
+}
+
+
+
+/* ========================================================= */
+.popular {
+    grid-area: popular;
+    background-color: #FFFFFF;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.popular-title {
+  
+    height: 18px;
+    background-color: #7bc424;
+    color: #fff;
+    padding-right: 10px;
+    padding-left: 10px;
+    border-radius: 5px;
+    font-size: 8px;
+    line-height: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.popular h2{
+     font-family: "Arvo", sans-serif;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 32px;
+    color: #333333;
+    padding-top: 10px;
+}
+/* ========================================================== */
+.touch-photos {
+    grid-area: touch-photos;
+    background-color: #FFFFFF;
+    display: flex;
+  justify-content: space-around;
+  align-items: center;
+    overflow: hidden;
+    padding: 0 20px;
+}
+.touch-photos .photos-text h4{
+     font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 20px;
+    color: #9FA3A7;
+}
+.touch-photos .photos-text h3{
+    margin-top: 10px;
+    margin-bottom: 20px;
+   font-family: "Arvo", sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+    color: #333333;
+}
+.touch-photos .photos-text p{
+    font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    line-height: 26px;
+    font-weight: 400;
+    color: #9FA3A7;
+}
+.photos-img {
+    width: 40%;
+    margin-top: 40px;
+}
+.photos-img img{
+  max-width: 100%;
+    vertical-align: middle;
+    display: inline-block;
+}
+/* =========================================================== */
+.iphone-screen {
+    grid-area: iphone-screen;
+    background-color: #FFFFFF;
+    display: flex;
+   align-items: flex-end;
+   justify-content: center;
+}
+.iphone-screen .iphone-img{
+    width: 40%;
+}
+.iphone-screen .iphone-img .screen{
+    overflow: hidden;
+    width: 100%;
+}
+.iphone-screen .iphone-img .screen img{
+    position: relative;
+    left: -100%;
+    width: 155%;
+   display: block;
+   padding-top: 10px;
+ 
+}
+.iphone-screen .iphone-img h4{
+     font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    line-height: 20px;
+    letter-spacing: 2px;
+    color:#9FA3A7;
+}
+.iphone-screen .iphone-img h2{
+font-family: "Arvo", sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+    color: #333333;
+    padding: 15px 0;
+}
+
+.iphone-screen .iphone-text{
+    width: 40%;
+    /* padding-bottom: 120px; */
+}
+.iphone-screen .iphone-text p{
+     font-family: "Open Sans", sans-serif;
+    font-size: 14px;
+    line-height: 26px;
+    font-weight: 400;
+    color: #9fa3a7;
+    padding-bottom: 15px;
+}
+.iphone-screen .iphone-text a{
+     font-family: "Open Sans", sans-serif;
+    font-size: 12px;
+    line-height: 26px;
+    font-weight: 700;
+    letter-spacing: 2.4px;
+    color: #27b9c2;
+    text-decoration: none;
+}
+/* =========================================================== */
+.best-choice {
+    grid-area: best-choice;
+    background-color: rgb(26, 37, 14);
+    position: relative;
+    padding-top: 30px;
+    background-color: #93b6b7;
+    background-image: url(../imgs/imgi_13_5bc2f42d5a5ed97dab707e7e_UX.png);
+    background-position: 50% 100%;
+    background-size: 80%;
+    background-repeat: no-repeat;
+    text-align: center;
+}
+.best-choice .choice-title{
+    position: absolute;
+    left: 30px;
+    top: 20px;
+    padding-right: 10px;
+    padding-left: 10px;
+    border-radius: 5px;
+    color: #fff;
+    background-color: #fa684f;
+    font-family: "Open Sans", sans-serif;
+    font-size: 12px;
+    line-height: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.best-choice h2{
+    color: #fff;
+font-size: 22px;
+font-family: "Arvo", sans-serif;
+    line-height: 32px;
+    font-weight: 700;
+    padding-top: 31px;
+    padding-bottom: 31px;
+}
+.ipad{
+    background-color: #7bc424;
+    width: 92%;
+    position: relative;
+
+}
+.best-choice img{
+    width: 100%;
+    position: absolute;
+    left: -14%;
+
+    display: block;
+}
+.choice-img{
+    display: flex;
+    flex-direction: column;
+    justify-content:flex-end;
+    align-items: center;
+}
+/* =========================================================== */
+.display-vision {
+    grid-area: display-vision;
+    background-color: #2C2C2C;
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    overflow: hidden;
+    padding-right: 5%;
+    padding-left: 5%;
+}
+.display-vision .vision-img{
+    width: 40%;
+}
+.display-vision .vision-img img{
+    width: 100%;
+}
+.display-vision .vision-text{
+    width: 40%;
+}
+.display-vision .vision-text h2{
+    font-family: "Arvo", sans-serif;
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 400;
+    color: #fff;
+}
